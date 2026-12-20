@@ -65,7 +65,7 @@ nav a:hover::after{transform:scaleX(1)}
    <span><b>لمسة ديكورات الشرقية</b><small>ديكورات داخلية · تجديد وترميم</small></span>
   </a>
   <nav id="nav" aria-label="القائمة الرئيسية"><ul>
-   <li><a href="#home">الرئيسية</a></li><li><a href="#about">من نحن</a></li><li><a href="#services">خدماتنا</a></li><li><a href="#gallery">معرض الأعمال</a></li><li><a href="#videos">جولات مصوّرة</a></li><li><a href="#reviews">آراء العملاء</a></li><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#contact">اتصل بنا</a></li>
+   <li><a href="#home">الرئيسية</a></li><li><a href="#about">من نحن</a></li><li><a href="#services">خدماتنا</a></li><li><a href="#business">للشركات</a></li><li><a href="#gallery">معرض الأعمال</a></li><li><a href="#videos">جولات مصوّرة</a></li><li><a href="#reviews">آراء العملاء</a></li><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#contact">اتصل بنا</a></li>
   </ul></nav>
   <a class="btn hcta" href="#contact">اطلب تسعيرة</a>
   <button class="menu" id="menu" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav"><svg width="22" height="14" viewBox="0 0 22 14"><path d="M0 1h22M0 7h22M8 13h14" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -201,6 +201,47 @@ nav a:hover::after{transform:scaleX(1)}
 @media(hover:none){.gi figcaption{opacity:1;transform:none;padding-top:30px;font-size:14px}}
 @media(max-width:760px){.ggrid{columns:2;column-gap:10px}.gi{margin-bottom:10px}}
 </style>
+<style>
+.biz{background:var(--black);color:var(--cream)}
+.biz .kick{color:#5cc6c1}.biz .sub{color:#b9b0a3}
+.biz .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(32px,6vw,90px);align-items:start}
+.biz h2{margin-bottom:18px}
+.biz .who{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 30px}
+.biz .who span{border:1px solid #4a443d;padding:8px 14px;font-size:14px;color:#e6ddd0}
+.biz .acts{display:flex;flex-wrap:wrap;gap:12px}
+.biz .btn.ghost{color:var(--cream);border-color:#6f665b}.biz .btn.ghost:hover{background:#5cc6c1;border-color:#5cc6c1}
+.biz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid #34302c}
+.biz-grid div{padding:24px 0;border-bottom:1px solid #34302c;padding-inline-end:22px}
+.biz-grid b{display:block;font:600 19px/1.4 var(--h);color:#7fd6d1;margin-bottom:6px}
+.biz-grid p{margin:0;color:#b9b0a3;font-size:16px}
+@media(max-width:860px){.biz .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.biz-grid{grid-template-columns:1fr}}
+</style>
+<section class="band biz" id="business" aria-labelledby="biz-t">
+ <div class="wrap">
+  <div>
+   <div class="kick">للشركات والمؤسسات</div>
+   <h2 id="biz-t">أسعار خاصة لمشاريع الشركات والمؤسسات</h2>
+   <p class="sub">إذا عندك مشروع بأكثر من وحدة أو مساحة كبيرة، نقدّم لك عرض سعر خاص حسب حجم المشروع ونطاق العمل، مع تنفيذ منظّم من المعاينة حتى التسليم.</p>
+   <div class="who" aria-label="لمن هذه الخدمة">
+    <span>شركات التطوير العقاري</span><span>المقاولون</span><span>الفنادق والشقق المفروشة</span><span>المكاتب والشركات</span><span>المطاعم والمقاهي</span><span>العيادات والمعارض</span>
+   </div>
+   <div class="acts">
+    <a class="btn wa" data-wa="السلام عليكم، لدينا مشروع لشركة/مؤسسة ونرغب في عرض سعر خاص من لمسة ديكورات الشرقية" href="https://wa.me/966509265229" target="_blank" rel="noopener">اطلب عرض سعر للمشروع</a>
+    <a class="btn ghost" href="#contact" id="biz-form">أرسل تفاصيل المشروع</a>
+   </div>
+  </div>
+  <div class="biz-grid">
+   <div><b>أسعار حسب حجم المشروع</b><p>تسعيرة خاصة للكميات والمشاريع متعددة الوحدات.</p></div>
+   <div><b>عرض سعر مفصّل</b><p>بنود واضحة لكل خدمة ومدة تنفيذ متفق عليها قبل البدء.</p></div>
+   <div><b>تنفيذ على مراحل</b><p>جدول عمل يناسب مراحل مشروعك وتسليم كل مرحلة في وقتها.</p></div>
+   <div><b>جهة واحدة لكل الأعمال</b><p>خزائن، مطابخ، جدران، أرضيات، جبس، دهانات وستائر بفريق واحد.</p></div>
+   <div><b>معاينة ومقاسات في الموقع</b><p>زيارة المشروع وأخذ المقاسات واقتراح الخامات المناسبة للميزانية.</p></div>
+   <div><b>تواصل مباشر</b><p>متابعة مستمرة مع المعرض طوال فترة التنفيذ.</p></div>
+  </div>
+ </div>
+</section>
+
 <section class="band gal" id="gallery">
  <div class="wrap">
   <div class="top"><div><div class="kick">معرض الصور والأعمال</div><h2>من مشاريعنا المنفّذة</h2></div><p class="sub" style="margin:0">اضغط على أي صورة لتكبيرها وتصفّح التفاصيل.</p></div>
@@ -345,7 +386,9 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--gold)}
    <div class="f w"><span class="lab" id="slab">الخدمات المطلوبة</span><div class="opts" role="group" aria-labelledby="slab" id="fsvc"></div><span class="err" id="e-fsvc"></span></div>
    <div class="f"><span class="lab" id="rlab">نوع الطلب</span><div class="opts" role="radiogroup" aria-labelledby="rlab">
     <label><input type="radio" name="freq" id="r1" value="طلب تسعيرة" checked><span>طلب تسعيرة</span></label>
-    <label><input type="radio" name="freq" id="r2" value="حجز معاينة"><span>حجز معاينة</span></label></div></div>
+    <label><input type="radio" name="freq" id="r2" value="حجز معاينة"><span>حجز معاينة</span></label>
+    <label><input type="radio" name="freq" id="r3" value="مشروع شركة / مؤسسة"><span>مشروع شركة / مؤسسة</span></label></div></div>
+   <div class="f" id="fco-w" hidden><label class="lab" for="fco">اسم الشركة / المؤسسة</label><input id="fco" name="fco" autocomplete="organization"></div>
    <div class="f"><label class="lab" for="fcity">المدينة والحي</label><input id="fcity" name="fcity" autocomplete="address-level2" placeholder="مثال: الدمام، حي الشاطئ"></div>
    <div class="f"><label class="lab" for="fdate">الموعد المفضّل للمعاينة</label><input id="fdate" name="fdate" type="date"></div>
    <div class="f"><label class="lab" for="farea">المساحة التقريبية (م²)</label><input id="farea" name="farea" type="number" inputmode="numeric" min="0"></div>
@@ -380,7 +423,7 @@ footer.ft{background:var(--black);color:#b5a998;font-size:15px}
   <div class="cols">
    <div><a href="#home" aria-label="لمسة ديكورات الشرقية"><img src="logo-light.png" width="180" height="206" alt="شعار لمسة ديكورات الشرقية" style="height:auto"></a><p style="margin-top:18px;max-width:26em">نصنع الجمال في كل زاوية.. ونمنح منزلك لمسة استثنائية.</p></div>
    <div><h3>الخدمات</h3><ul id="ftsvc"></ul></div>
-   <div><h3>روابط</h3><ul><li><a href="#about">من نحن</a></li><li><a href="#gallery">معرض الأعمال</a></li><li><a href="#videos">جولات مصوّرة</a></li><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#contact">اتصل بنا</a></li></ul></div>
+   <div><h3>روابط</h3><ul><li><a href="#about">من نحن</a></li><li><a href="#business">للشركات والمؤسسات</a></li><li><a href="#gallery">معرض الأعمال</a></li><li><a href="#videos">جولات مصوّرة</a></li><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#contact">اتصل بنا</a></li></ul></div>
   </div>
   <div class="bottom"><span>© <span id="yr"></span> لمسة ديكورات الشرقية. جميع الحقوق محفوظة.</span><a href="#top">العودة للأعلى ↑</a></div>
  </div>
@@ -545,11 +588,13 @@ form.addEventListener("submit",e=>{
  const n=$("#fname").value.trim(),ph=$("#fphone").value.replace(/[\s-]/g,""),sv=$$("#fsvc input:checked").map(x=>x.value);
  const ok=[err("fname",n.length<2?"يرجى كتابة الاسم":""),err("fphone",/^(\+?9665|05)\d{8}$/.test(ph)?"":"أدخل رقم جوال صحيح مثل 05xxxxxxxx"),err("fsvc",sv.length?"":"اختر خدمة واحدة على الأقل")];
  if(ok.includes(false)){form.querySelector("[aria-invalid=true]")?.focus?.();if(!ok[2]&&ok[0]&&ok[1])$("#fsvc input").focus();return}
- const rq=form.querySelector("[name=freq]:checked").value,city=$("#fcity").value.trim(),dt=$("#fdate").value,ar2=$("#farea").value,m=$("#fmsg").value.trim();
- msg=`${rq} — لمسة ديكورات الشرقية\nالاسم: ${n}\nالجوال: ${ph}\nالخدمات: ${sv.join("، ")}${city?`\nالموقع: ${city}`:""}${dt?`\nالموعد المفضّل: ${dt}`:""}${ar2?`\nالمساحة: ${ar2} م²`:""}${m?`\nالتفاصيل: ${m}`:""}${files.length?`\nالصور: سأرسل ${files.length} صور للمكان في المحادثة`:""}`;
+ const co=$("#fco").value.trim(),rq=form.querySelector("[name=freq]:checked").value,city=$("#fcity").value.trim(),dt=$("#fdate").value,ar2=$("#farea").value,m=$("#fmsg").value.trim();
+ msg=`${rq} — لمسة ديكورات الشرقية${co&&$("#r3").checked?`\nالجهة: ${co}`:""}\nالاسم: ${n}\nالجوال: ${ph}\nالخدمات: ${sv.join("، ")}${city?`\nالموقع: ${city}`:""}${dt?`\nالموعد المفضّل: ${dt}`:""}${ar2?`\nالمساحة: ${ar2} م²`:""}${m?`\nالتفاصيل: ${m}`:""}${files.length?`\nالصور: سأرسل ${files.length} صور للمكان في المحادثة`:""}`;
  $("#done-t").textContent=`شكرًا ${n}، طلبك جاهز. اضغط الزر لإرساله عبر واتساب${files.length?`، ثم أرفق الصور (${ar(files.length)}) في المحادثة نفسها`:""}.`;
  $("#wa").href=wa(msg);$("#done").classList.add("show");$("#done").scrollIntoView({block:"nearest"});
 });
+const syncCo=()=>{$("#fco-w").hidden=!$("#r3").checked};$$("[name=freq]").forEach(r=>r.addEventListener("change",syncCo));
+$("#biz-form").addEventListener("click",()=>{$("#r3").checked=true;syncCo()});
 $("#copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(msg);$("#copy").textContent="تم النسخ"}catch{$("#copy").textContent="تعذّر النسخ"}});
 }
 </script>
