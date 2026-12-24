@@ -182,7 +182,7 @@ nav a:hover::after{transform:scaleX(1)}
 </style>
 <section class="band svc" id="services">
  <div class="wrap">
-  <div class="head"><div><div class="kick">خدماتنا</div><h2>تسع خدمات، وجودة واحدة في كل زاوية</h2></div><p class="sub" style="margin:0">اختر الخدمة لتطلبها مباشرة عبر واتساب، أو اطّلع على أعمالها في المعرض.</p></div>
+  <div class="head"><div><div class="kick">خدماتنا</div><h2>تسع خدمات، وجودة واحدة في كل زاوية</h2></div><p class="sub" style="margin:0">اطّلع على خدماتنا وشاهد أعمال كل خدمة في المعرض.</p></div>
   <div id="srvlist"></div>
  </div>
 </section>
@@ -230,10 +230,6 @@ nav a:hover::after{transform:scaleX(1)}
    <p class="sub">إذا عندك مشروع بأكثر من وحدة أو مساحة كبيرة، نقدّم لك عرض سعر خاص حسب حجم المشروع ونطاق العمل، مع تنفيذ منظّم من المعاينة حتى التسليم.</p>
    <div class="who" aria-label="لمن هذه الخدمة">
     <span>شركات التطوير العقاري</span><span>المقاولون</span><span>الفنادق والشقق المفروشة</span><span>المكاتب والشركات</span><span>المطاعم والمقاهي</span><span>العيادات والمعارض</span>
-   </div>
-   <div class="acts">
-    <a class="btn wa" data-wa="السلام عليكم، لدينا مشروع لشركة/مؤسسة ونرغب في عرض سعر خاص من شركة إشراق NP لمسة ديكورات الشرقية" href="https://wa.me/966509265229" target="_blank" rel="noopener">اطلب عرض سعر للمشروع</a>
-    <a class="btn ghost" href="#contact" id="biz-form">أرسل تفاصيل المشروع</a>
    </div>
   </div>
   <div class="biz-grid">
@@ -311,7 +307,7 @@ details p{color:var(--soft);padding-bottom:20px;margin:0;max-width:60ch}
 </style>
 <section class="band faq" id="faq">
  <div class="wrap">
-  <div><div class="kick">الأسئلة الشائعة</div><h2>قبل أن تتواصل معنا</h2><p class="sub" style="margin-top:16px">لم تجد إجابتك؟ راسلنا على واتساب ونرد عليك في أوقات العمل.</p><a class="btn wa" style="margin-top:12px" data-wa="السلام عليكم، لدي استفسار" href="https://wa.me/966509265229" target="_blank" rel="noopener">اسألنا عبر واتساب</a></div>
+  <div><div class="kick">الأسئلة الشائعة</div><h2>قبل أن تتواصل معنا</h2><p class="sub" style="margin-top:16px">إجابات عن أكثر ما يسأل عنه عملاؤنا.</p></div>
   <div id="faqlist"></div>
  </div>
 </section>
@@ -496,7 +492,7 @@ const svcs=[
 const count=k=>G.filter(g=>g[1].split(" ").includes(k)).length;
 $("#strip").innerHTML=svcs.map(s=>`<a href="#svc-${s.k}">${s.t}</a>`).join("");
 $("#ftsvc").innerHTML=svcs.map(s=>`<li><a href="#svc-${s.k}">${s.t}</a></li>`).join("");
-$("#srvlist").innerHTML=svcs.map(s=>{const g=G.find(x=>x[0]===s.img),n=count(s.k);return `<article class="srv" id="svc-${s.k}">${g?`<button type="button" class="ph" data-open="${s.img}" aria-label="تكبير صورة ${s.t}">${img(s.img,g[2],"(max-width:820px) 100vw, 50vw")}${n?`<span class="n">${ar(n)} ${n>10?"صورة":"صور"}</span>`:""}</button>`:`<div class="ph ph-empty" aria-hidden="true"><svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="8" y="8" width="104" height="24"/><path d="M34 8v24M60 8v24M86 8v24M8 50h104M8 50v32h104V50M34 50v32M60 50v32M86 50v32M44 41h32"/><circle cx="72" cy="66" r="1.6"/><circle cx="98" cy="66" r="1.6"/></svg><span>صمّم مطبخك معنا</span><small>أرسل مقاسات المطبخ وصورته ونقترح لك التصميم والخامات</small></div>`}<div><span class="tag">${s.tag}</span><h3>${s.t}</h3><details class="more"${matchMedia("(max-width:820px)").matches?"":" open"}><summary>تفاصيل الخدمة</summary><p>${s.d}</p><ul>${s.f.map(x=>`<li>${x}</li>`).join("")}</ul></details><div class="acts"><a class="btn wa" href="${wa(`السلام عليكم، أرغب في خدمة: ${s.t}`)}" target="_blank" rel="noopener">اطلب الخدمة عبر واتساب</a>${n?`<button type="button" class="btn ghost" data-filter="${s.k}">شاهد الأعمال</button>`:""}</div></div></article>`}).join("");
+$("#srvlist").innerHTML=svcs.map(s=>{const g=G.find(x=>x[0]===s.img),n=count(s.k);return `<article class="srv" id="svc-${s.k}">${g?`<button type="button" class="ph" data-open="${s.img}" aria-label="تكبير صورة ${s.t}">${img(s.img,g[2],"(max-width:820px) 100vw, 50vw")}${n?`<span class="n">${ar(n)} ${n>10?"صورة":"صور"}</span>`:""}</button>`:`<div class="ph ph-empty" aria-hidden="true"><svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="8" y="8" width="104" height="24"/><path d="M34 8v24M60 8v24M86 8v24M8 50h104M8 50v32h104V50M34 50v32M60 50v32M86 50v32M44 41h32"/><circle cx="72" cy="66" r="1.6"/><circle cx="98" cy="66" r="1.6"/></svg><span>صمّم مطبخك معنا</span><small>أرسل مقاسات المطبخ وصورته ونقترح لك التصميم والخامات</small></div>`}<div><span class="tag">${s.tag}</span><h3>${s.t}</h3><details class="more"${matchMedia("(max-width:820px)").matches?"":" open"}><summary>تفاصيل الخدمة</summary><p>${s.d}</p><ul>${s.f.map(x=>`<li>${x}</li>`).join("")}</ul></details><div class="acts">${n?`<button type="button" class="btn ghost" data-filter="${s.k}">شاهد الأعمال</button>`:""}</div></div></article>`}).join("");
 
 matchMedia("(max-width:820px)").addEventListener("change",e=>$$(".srv .more").forEach(d=>d.open=!e.matches));
 
@@ -600,7 +596,6 @@ form.addEventListener("submit",e=>{
  $("#wa").href=wa(msg);$("#done").classList.add("show");$("#done").scrollIntoView({block:"nearest"});
 });
 const syncCo=()=>{$("#fco-w").hidden=!$("#r3").checked};$$("[name=freq]").forEach(r=>r.addEventListener("change",syncCo));
-$("#biz-form").addEventListener("click",()=>{$("#r3").checked=true;syncCo()});
 $("#copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(msg);$("#copy").textContent="تم النسخ"}catch{$("#copy").textContent="تعذّر النسخ"}});
 }
 </script>
